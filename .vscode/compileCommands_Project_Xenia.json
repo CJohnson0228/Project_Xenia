@@ -1,0 +1,338 @@
+[
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Project_Xenia.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Project_XeniaCharacter.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Project_XeniaGameMode.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Project_XeniaPlayerController.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/AI/CombatAIController.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/AI/CombatEnemy.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/AI/CombatEnemySpawner.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/AI/CombatStateTreeUtility.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/AI/EnvQueryContext_Danger.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/AI/EnvQueryContext_Player.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Animation/AnimNotify_CheckChargedAttack.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Animation/AnimNotify_CheckCombo.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Animation/AnimNotify_DoAttackTrace.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/CombatCharacter.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/CombatGameMode.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/CombatPlayerController.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Gameplay/CombatActivationVolume.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Gameplay/CombatCheckpointVolume.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Gameplay/CombatDamageableBox.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Gameplay/CombatDummy.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Gameplay/CombatLavaFloor.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Interfaces/CombatActivatable.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Interfaces/CombatAttacker.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/Interfaces/CombatDamageable.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Combat/UI/CombatLifeBar.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Platforming/Animation/AnimNotify_EndDash.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Platforming/PlatformingCharacter.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Platforming/PlatformingGameMode.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_Platforming/PlatformingPlayerController.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/AI/SideScrollingAIController.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/AI/SideScrollingNPC.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/AI/SideScrollingStateTreeUtility.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/Gameplay/SideScrollingJumpPad.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/Gameplay/SideScrollingMovingPlatform.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/Gameplay/SideScrollingPickup.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/Gameplay/SideScrollingSoftPlatform.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/Interfaces/SideScrollingInteractable.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/SideScrollingCameraManager.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/SideScrollingCharacter.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/SideScrollingGameMode.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/SideScrollingPlayerController.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	},
+	{
+		"file": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Source/Project_Xenia/Variant_SideScrolling/UI/SideScrollingUI.cpp",
+		"arguments": [
+			"/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/projects/UE5_Projects/projects/Project_Xenia/.vscode/compileCommands_Project_Xenia/Project_Xenia.0.rsp"
+		],
+		"directory": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Source"
+	}
+]

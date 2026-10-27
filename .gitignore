@@ -1,0 +1,8 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.idea/
+.vs/
+*.sln
+cmake-build-*/
