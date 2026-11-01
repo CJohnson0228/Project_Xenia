@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "2919FCE6-39E0-4E0C-A136-C4A791E61A58",
+	"EngineAssociation": "{2919FCE6-39E0-4E0C-A136-C4A791E61A58}",
 	"Category": "",
 	"Description": "",
 	"Modules": [
@@ -29,6 +29,14 @@
 		},
 		{
 			"Name": "GameplayStateTree",
+			"Enabled": true
+		},
+		{
+			"Name": "MCPClientToolset",
+			"Enabled": true
+		},
+		{
+			"Name": "ModelContextProtocol",
 			"Enabled": true
 		}
 	]
