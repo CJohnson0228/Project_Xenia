@@ -10,6 +10,9 @@
 class USpringArmComponent;
 class UCameraComponent;
 class UInputAction;
+class UInputMappingContext;
+class UXeniaHealthComponent;
+class AXeniaInteractable;
 struct FInputActionValue;
 
 DECLARE_LOG_CATEGORY_EXTERN(LogTemplateCharacter, Log, All);
@@ -80,6 +83,63 @@ protected:
 	UPROPERTY(EditAnywhere, Category="Camera", meta = (ClampMin = "0.1"))
 	float CameraBlendSpeed = 8.0f;
 
+	// ---------------- demo combat (Lvl_Intro walkthrough)
+
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Combat", meta = (AllowPrivateAccess = "true"))
+	TObjectPtr<UXeniaHealthComponent> Health;
+
+	/** Rounds per magazine */
+	UPROPERTY(EditAnywhere, Category="Combat")
+	int32 MagazineSize = 32;
+
+	/** Seconds between shots while the trigger is held */
+	UPROPERTY(EditAnywhere, Category="Combat")
+	float FireInterval = 0.11f;
+
+	UPROPERTY(EditAnywhere, Category="Combat")
+	float WeaponDamage = 20.0f;
+
+	UPROPERTY(EditAnywhere, Category="Combat")
+	float ReloadTime = 1.6f;
+
+	/** Inputs added at runtime so the demo needs no Blueprint or input asset edits */
+	UPROPERTY(Transient)
+	TObjectPtr<UInputMappingContext> DemoMappingContext;
+	UPROPERTY(Transient)
+	TObjectPtr<UInputAction> DemoFireAction;
+	UPROPERTY(Transient)
+	TObjectPtr<UInputAction> DemoReloadAction;
+	UPROPERTY(Transient)
+	TObjectPtr<UInputAction> DemoInteractAction;
+	UPROPERTY(Transient)
+	TObjectPtr<UInputAction> DemoDrawAction;
+
+	bool bHasWeapon = false;
+	bool bFireHeld = false;
+	bool bReloading = false;
+	bool bInteractHeld = false;
+	bool bDead = false;
+	int32 Ammo = 0;
+	double NextShotTime = 0.0;
+	double ReloadDoneTime = 0.0;
+	double LastHitMarkerTime = -10.0;
+	float InteractProgress = 0.0f;
+
+	UPROPERTY(Transient)
+	TObjectPtr<AXeniaInteractable> FocusInteractable;
+
+	void EnsureDemoInput();
+	void FireStarted() { bFireHeld = true; }
+	void FireStopped() { bFireHeld = false; }
+	void InteractStarted() { bInteractHeld = true; }
+	void InteractStopped() { bInteractHeld = false; InteractProgress = 0.0f; }
+	void StartReload();
+	void FireShot();
+	void UpdateInteraction(float DeltaSeconds);
+
+	UFUNCTION()
+	void HandleDeath(AActor* Killer);
+
 	/** True while the weapon is drawn. Replicated so every machine uses the same rotation model. */
 	UPROPERTY(ReplicatedUsing = OnRep_WeaponDrawn, BlueprintReadOnly, Category="Combat")
 	bool bWeaponDrawn = false;
@@ -92,6 +152,23 @@ public:
 	virtual void Tick(float DeltaSeconds) override;
 
 	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
+
+	virtual void BeginPlay() override;
+	virtual void PawnClientRestart() override;
+
+	/** Hand the player a rifle (and draw it if bAnnounce) */
+	void GiveWeapon(bool bDrawNow);
+
+	bool HasWeapon() const { return bHasWeapon; }
+	bool IsWeaponDrawn() const { return bWeaponDrawn; }
+	bool IsReloading() const { return bReloading; }
+	bool IsDead() const { return bDead; }
+	int32 GetAmmo() const { return Ammo; }
+	int32 GetMagazineSize() const { return MagazineSize; }
+	float GetInteractProgress() const { return InteractProgress; }
+	float GetHitMarkerAlpha() const;
+	AXeniaInteractable* GetFocusInteractable() const { return FocusInteractable; }
+	UXeniaHealthComponent* GetHealthComponent() const { return Health; }
 
 protected:
 

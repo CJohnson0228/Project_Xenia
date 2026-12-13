@@ -13145,175 +13145,175 @@ UnrealServer-Win64-Shipping:
 UnrealServer: UnrealServer-Linux-Development
 
 Project_Xenia-Android-Debug:
-	 $(BUILD) Project_Xenia Android Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Android Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Android-DebugGame:
-	 $(BUILD) Project_Xenia Android DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Android DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Android-Development:
-	 $(BUILD) Project_Xenia Android Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Android Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Android-Test:
-	 $(BUILD) Project_Xenia Android Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Android Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Android-Shipping:
-	 $(BUILD) Project_Xenia Android Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Android Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-IOS-Debug:
-	 $(BUILD) Project_Xenia IOS Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia IOS Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-IOS-DebugGame:
-	 $(BUILD) Project_Xenia IOS DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia IOS DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-IOS-Development:
-	 $(BUILD) Project_Xenia IOS Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia IOS Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-IOS-Test:
-	 $(BUILD) Project_Xenia IOS Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia IOS Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-IOS-Shipping:
-	 $(BUILD) Project_Xenia IOS Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia IOS Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Linux-Debug:
-	 $(BUILD) Project_Xenia Linux Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Linux Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Linux-DebugGame:
-	 $(BUILD) Project_Xenia Linux DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Linux DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Linux-Development:
-	 $(BUILD) Project_Xenia Linux Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Linux Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Linux-Test:
-	 $(BUILD) Project_Xenia Linux Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Linux Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Linux-Shipping:
-	 $(BUILD) Project_Xenia Linux Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Linux Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-LinuxArm64-Debug:
-	 $(BUILD) Project_Xenia LinuxArm64 Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia LinuxArm64 Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-LinuxArm64-DebugGame:
-	 $(BUILD) Project_Xenia LinuxArm64 DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia LinuxArm64 DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-LinuxArm64-Development:
-	 $(BUILD) Project_Xenia LinuxArm64 Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia LinuxArm64 Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-LinuxArm64-Test:
-	 $(BUILD) Project_Xenia LinuxArm64 Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia LinuxArm64 Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-LinuxArm64-Shipping:
-	 $(BUILD) Project_Xenia LinuxArm64 Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia LinuxArm64 Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Mac-Debug:
-	 $(BUILD) Project_Xenia Mac Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Mac Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Mac-DebugGame:
-	 $(BUILD) Project_Xenia Mac DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Mac DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Mac-Development:
-	 $(BUILD) Project_Xenia Mac Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Mac Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Mac-Test:
-	 $(BUILD) Project_Xenia Mac Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Mac Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Mac-Shipping:
-	 $(BUILD) Project_Xenia Mac Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Mac Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-TVOS-Debug:
-	 $(BUILD) Project_Xenia TVOS Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia TVOS Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-TVOS-DebugGame:
-	 $(BUILD) Project_Xenia TVOS DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia TVOS DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-TVOS-Development:
-	 $(BUILD) Project_Xenia TVOS Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia TVOS Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-TVOS-Test:
-	 $(BUILD) Project_Xenia TVOS Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia TVOS Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-TVOS-Shipping:
-	 $(BUILD) Project_Xenia TVOS Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia TVOS Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-VisionOS-Debug:
-	 $(BUILD) Project_Xenia VisionOS Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia VisionOS Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-VisionOS-DebugGame:
-	 $(BUILD) Project_Xenia VisionOS DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia VisionOS DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-VisionOS-Development:
-	 $(BUILD) Project_Xenia VisionOS Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia VisionOS Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-VisionOS-Test:
-	 $(BUILD) Project_Xenia VisionOS Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia VisionOS Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-VisionOS-Shipping:
-	 $(BUILD) Project_Xenia VisionOS Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia VisionOS Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Win64-Debug:
-	 $(BUILD) Project_Xenia Win64 Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Win64 Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Win64-DebugGame:
-	 $(BUILD) Project_Xenia Win64 DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Win64 DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Win64-Development:
-	 $(BUILD) Project_Xenia Win64 Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Win64 Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Win64-Test:
-	 $(BUILD) Project_Xenia Win64 Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Win64 Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia-Win64-Shipping:
-	 $(BUILD) Project_Xenia Win64 Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_Xenia Win64 Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_Xenia: Project_Xenia-Linux-Development
 
 Project_XeniaEditor-Linux-Debug:
-	 $(BUILD) Project_XeniaEditor Linux Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Linux Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Linux-DebugGame:
-	 $(BUILD) Project_XeniaEditor Linux DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Linux DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Linux-Development:
-	 $(BUILD) Project_XeniaEditor Linux Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Linux Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Linux-Test:
-	 $(BUILD) Project_XeniaEditor Linux Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Linux Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Linux-Shipping:
-	 $(BUILD) Project_XeniaEditor Linux Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Linux Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Mac-Debug:
-	 $(BUILD) Project_XeniaEditor Mac Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Mac Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Mac-DebugGame:
-	 $(BUILD) Project_XeniaEditor Mac DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Mac DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Mac-Development:
-	 $(BUILD) Project_XeniaEditor Mac Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Mac Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Mac-Test:
-	 $(BUILD) Project_XeniaEditor Mac Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Mac Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Mac-Shipping:
-	 $(BUILD) Project_XeniaEditor Mac Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Mac Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Win64-Debug:
-	 $(BUILD) Project_XeniaEditor Win64 Debug  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Win64 Debug  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Win64-DebugGame:
-	 $(BUILD) Project_XeniaEditor Win64 DebugGame  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Win64 DebugGame  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Win64-Development:
-	 $(BUILD) Project_XeniaEditor Win64 Development  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Win64 Development  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Win64-Test:
-	 $(BUILD) Project_XeniaEditor Win64 Test  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Win64 Test  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor-Win64-Shipping:
-	 $(BUILD) Project_XeniaEditor Win64 Shipping  -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
+	 $(BUILD) Project_XeniaEditor Win64 Shipping  -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" $(ARGS)
 
 Project_XeniaEditor: Project_XeniaEditor-Linux-Development
 
 configure:
-	$(BUILD) -ProjectFiles -Project="/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject" -Game 
+	$(BUILD) -ProjectFiles -Project="/mnt/projects/Project_Xenia/Project_Xenia.uproject" -Game 
 
 .PHONY: $(TARGETS)

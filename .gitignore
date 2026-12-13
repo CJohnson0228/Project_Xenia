@@ -6,3 +6,14 @@ Saved/
 .vs/
 *.sln
 cmake-build-*/
+
+# Design/lore docs and reference material stay local (not part of the public repo)
+/README.md
+builddocs/
+Modelling_WIP/
+Reference Images/
+
+# Tool output
+__pycache__/
+*.log
+Tools/**/*.out

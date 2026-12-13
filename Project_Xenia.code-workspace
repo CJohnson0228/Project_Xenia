@@ -37,7 +37,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Debug",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -54,7 +54,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Debug",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -74,7 +74,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Debug",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -92,7 +92,7 @@
 					"Project_Xenia",
 					"Linux",
 					"DebugGame",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -109,7 +109,7 @@
 					"Project_Xenia",
 					"Linux",
 					"DebugGame",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -129,7 +129,7 @@
 					"Project_Xenia",
 					"Linux",
 					"DebugGame",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -147,7 +147,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Development",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -164,7 +164,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Development",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -184,7 +184,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Development",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -202,7 +202,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Test",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -219,7 +219,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Test",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -239,7 +239,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Test",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -257,7 +257,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Shipping",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -274,7 +274,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Shipping",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -294,7 +294,7 @@
 					"Project_Xenia",
 					"Linux",
 					"Shipping",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -312,7 +312,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Debug",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -329,7 +329,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Debug",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -349,7 +349,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Debug",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -367,7 +367,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"DebugGame",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -384,7 +384,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"DebugGame",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -404,7 +404,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"DebugGame",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -422,7 +422,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Development",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -439,7 +439,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Development",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -459,7 +459,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Development",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -477,7 +477,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Test",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -494,7 +494,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Test",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -514,7 +514,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Test",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -532,7 +532,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Shipping",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -549,7 +549,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Shipping",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -569,7 +569,7 @@
 					"Project_Xenia",
 					"LinuxArm64",
 					"Shipping",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -587,7 +587,7 @@
 					"Project_XeniaEditor",
 					"Linux",
 					"Debug",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -604,7 +604,7 @@
 					"Project_XeniaEditor",
 					"Linux",
 					"Debug",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -624,7 +624,7 @@
 					"Project_XeniaEditor",
 					"Linux",
 					"Debug",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -642,7 +642,7 @@
 					"Project_XeniaEditor",
 					"Linux",
 					"DebugGame",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -659,7 +659,7 @@
 					"Project_XeniaEditor",
 					"Linux",
 					"DebugGame",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -679,7 +679,7 @@
 					"Project_XeniaEditor",
 					"Linux",
 					"DebugGame",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -697,7 +697,7 @@
 					"Project_XeniaEditor",
 					"Linux",
 					"Development",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -714,7 +714,7 @@
 					"Project_XeniaEditor",
 					"Linux",
 					"Development",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex"
 				],
 				"problemMatcher": "$msCompile",
@@ -734,7 +734,7 @@
 					"Project_XeniaEditor",
 					"Linux",
 					"Development",
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-waitmutex",
 					"-clean"
 				],
@@ -752,7 +752,7 @@
 			{
 				"name": "Launch Project_Xenia (Debug)",
 				"request": "launch",
-				"program": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Binaries/Linux/Project_Xenia-Linux-Debug",
+				"program": "/mnt/projects/Project_Xenia/Binaries/Linux/Project_Xenia-Linux-Debug",
 				"preLaunchTask": "Project_Xenia Linux Debug Build",
 				"args": [
 				],
@@ -764,7 +764,7 @@
 			{
 				"name": "Launch Project_Xenia (DebugGame)",
 				"request": "launch",
-				"program": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Binaries/Linux/Project_Xenia-Linux-DebugGame",
+				"program": "/mnt/projects/Project_Xenia/Binaries/Linux/Project_Xenia-Linux-DebugGame",
 				"preLaunchTask": "Project_Xenia Linux DebugGame Build",
 				"args": [
 				],
@@ -776,7 +776,7 @@
 			{
 				"name": "Launch Project_Xenia (Development)",
 				"request": "launch",
-				"program": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Binaries/Linux/Project_Xenia",
+				"program": "/mnt/projects/Project_Xenia/Binaries/Linux/Project_Xenia",
 				"preLaunchTask": "Project_Xenia Linux Development Build",
 				"args": [
 				],
@@ -788,7 +788,7 @@
 			{
 				"name": "Launch Project_Xenia (Test)",
 				"request": "launch",
-				"program": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Binaries/Linux/Project_Xenia-Linux-Test",
+				"program": "/mnt/projects/Project_Xenia/Binaries/Linux/Project_Xenia-Linux-Test",
 				"preLaunchTask": "Project_Xenia Linux Test Build",
 				"args": [
 				],
@@ -800,7 +800,7 @@
 			{
 				"name": "Launch Project_Xenia (Shipping)",
 				"request": "launch",
-				"program": "/mnt/projects/UE5_Projects/projects/Project_Xenia/Binaries/Linux/Project_Xenia-Linux-Shipping",
+				"program": "/mnt/projects/Project_Xenia/Binaries/Linux/Project_Xenia-Linux-Shipping",
 				"preLaunchTask": "Project_Xenia Linux Shipping Build",
 				"args": [
 				],
@@ -815,7 +815,7 @@
 				"program": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
 				"preLaunchTask": "Project_XeniaEditor Linux Debug Build",
 				"args": [
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject"
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject"
 				],
 				"cwd": "/mnt/projects/UE5_Projects/Editor/UnrealEngine",
 				"type": "cppdbg",
@@ -828,7 +828,7 @@
 				"program": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
 				"preLaunchTask": "Project_XeniaEditor Linux DebugGame Build",
 				"args": [
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject"
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject"
 				],
 				"cwd": "/mnt/projects/UE5_Projects/Editor/UnrealEngine",
 				"type": "cppdbg",
@@ -841,7 +841,7 @@
 				"program": "/mnt/projects/UE5_Projects/Editor/UnrealEngine/Engine/Binaries/Linux/UnrealEditor",
 				"preLaunchTask": "Project_XeniaEditor Linux Development Build",
 				"args": [
-					"/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject"
+					"/mnt/projects/Project_Xenia/Project_Xenia.uproject"
 				],
 				"cwd": "/mnt/projects/UE5_Projects/Editor/UnrealEngine",
 				"type": "cppdbg",
@@ -857,7 +857,7 @@
 				"args": [
 					"-projectfiles",
 					"-vscode",
-					"-project=/mnt/projects/UE5_Projects/projects/Project_Xenia/Project_Xenia.uproject",
+					"-project=/mnt/projects/Project_Xenia/Project_Xenia.uproject",
 					"-game",
 					"-engine",
 					"-dotnet"
